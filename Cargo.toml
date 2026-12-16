@@ -1,0 +1,8 @@
+[package]
+name = "cache-sim"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cache-sim"
+path = "src/main.rs"
